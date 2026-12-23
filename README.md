@@ -111,9 +111,8 @@ A clean interface for checking weather information.
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=guddy2005&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&icon_color=38BDF8&text_color=E6EDF3&rank_icon=github" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guddy2005&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=E6EDF3" />
 
-<img src="https://streak-stats.demolab.com?user=guddy2005&hide_border=true&background=0B1220&ring=38BDF8&fire=176BFF&currStreakLabel=38BDF8&sideLabels=E6EDF3&dates=91A4B7" />
+<img src="https://streak-stats.demolab.com?user=guddy2005&hide_border=true&background=0B1220&ring=38BDF8&fire=176BFF&currStreakLabel=38BDF8&currStreakNum=E6EDF3&sideLabels=E6EDF3&sideNums=E6EDF3&dates=91A4B7&stroke=38BDF8" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=guddy2005&bg_color=0B1220&color=38BDF8&line=176BFF&point=FFFFFF&area=true&hide_border=true" width="98%" />
 
 </div>
 
