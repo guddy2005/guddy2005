@@ -43,11 +43,11 @@ and intelligent systems that solve real problems.
 
 ## 01 / A little about me
 
-- 🎓 B.Tech in **Artificial Intelligence & Machine Learning**
-- ⚡ I build across the stack — from responsive UI to backend APIs.
-- 🧠 Exploring **LLMs, RAG, machine learning and AI-powered products**.
-- 🧩 I like solving practical problems and making software feel simple.
-- 🌱 Currently learning, experimenting and shipping projects.
+- 🎓 B.Tech graduate in **Artificial Intelligence & Machine Learning**
+- 💻 Building end-to-end experiences — from polished interfaces to powerful backend APIs.
+- 🤖 Exploring **LLMs, RAG, machine learning and AI-powered products**.
+- 🔍 Turning complex problems into simple, practical software.
+- 🚀 Always learning, experimenting and bringing new ideas to life.
 
 ## 02 / My toolbox
 
