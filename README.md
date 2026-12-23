@@ -121,7 +121,7 @@ A clean interface for checking weather information.
 <div align="center">
 
 <a href="https://github.com/guddy2005"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" /></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8" /></a>
+<a href="https://www.linkedin.com/in/guddy-thakur/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8" /></a>
 
 <br/><br/>
 <sub>Thanks for stopping by. Have a good one! ✨</sub>
